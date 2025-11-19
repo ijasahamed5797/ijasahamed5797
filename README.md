@@ -47,7 +47,7 @@ Git • GitHub • VS Code
 ---
 
 ### 📫 Connect With Me
-- LinkedIn: linkedin.com/in/ijasahamedshajahan
+- LinkedIn: https://www.linkedin.com/in/ijasahamedshajahan
 - Email: ijasahamed5797@gmail.com 
 
 ---
